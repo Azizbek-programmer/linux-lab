@@ -1,0 +1,41 @@
+# Process Fundamentals (Jarayonlar asoslari)
+ - Linux'da Process nima?
+ - Program va Process farqi.
+ - Process qanday ishga tushadi?
+ - PID (Process ID) nima?
+ - PPID (Parent Process ID) nima?
+ - Parent Process va Child Process.
+ - Linux'da har bir process qanday identifikatsiya qilinadi?
+ - Process haqida umumiy tushuncha.
+
+⸻⸻⸻⸻⸻⸻⸻⸻⸻⸻⸻⸻⸻⸻⸻⸻⬟
+
+## 📘 1. Nazariy qism (Theory)
+| № | Mavzu | Tavsif |
+|---|---|---|
+| 1 | Process | Linux'da ishlayotgan dastur nusxasi (jarayon) |
+| 2 | Program vs Process | Diskdagi dastur va uning ishlayotgan jarayoni o‘rtasidagi farq |
+| 3 | Process Execution | Dastur ishga tushirilganda process qanday yaratilishi |
+| 4 | PID (Process ID) | Har bir processga beriladigan noyob identifikatsiya raqami |
+| 5 | PPID (Parent Process ID) | Processni yaratgan parent processning PID raqami |
+| 6 | Parent Process | Boshqa processni yaratgan jarayon |
+| 7 | Child Process | Boshqa process tomonidan yaratilgan jarayon |
+| 8 | Process Identification | Linux'da processlarni PID, PPID va nomi orqali aniqlash |
+
+
+## 💻 2. Amaliy qism (Practice)
+| № | Buyruq | Vazifasi |
+|---|---|---|
+| 1 | `whoami` | Joriy foydalanuvchini aniqlash |
+| 2 | `echo $$` | Joriy shell PID raqamini ko‘rish |
+| 3 | `echo $PPID` | Joriy shell PPID raqamini ko‘rish |
+| 4 | `ps` | Terminaldagi processlarni ko‘rish |
+| 5 | `ps -ef` | Tizimdagi barcha processlarni ko‘rish |
+| 6 | `ps -p PID -o pid,ppid,comm` | Process haqida batafsil ma'lumot olish |
+| 7 | `sleep 300 &` | Yangi background process yaratish |
+| 8 | `jobs -l` | Background joblarni ko‘rish |
+| 9 | `pstree -p` | Processlar daraxtini ko‘rish |
+| 10 | `pgrep -a sleep` | `sleep` processini PID orqali topish |
+| 11 | `ps -p PID -o pid,ppid,comm` | Processning PID va PPID qiymatlarini tekshirish |
+| 12 | `kill PID` | Test processni yakunlash |
+
